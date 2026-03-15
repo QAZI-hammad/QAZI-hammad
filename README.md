@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun factSoftware Engineering graduate passionate about software development and problem-solving.<br>Skilled in building applications and exploring modern technologies.<br>I enjoy learning new programming tools and improving my development skills.<br>Dedicated to creating efficient, reliable, and user-focused software solutions.
+Software Engineering graduate passionate about software development and problem-solving.<br>Skilled in building applications and exploring modern technologies.<br>I enjoy learning new programming tools and improving my development skills.<br>Dedicated to creating efficient, reliable, and user-focused software solutions.
 
 
 ## 🌐 Socials:
